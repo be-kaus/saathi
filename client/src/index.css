@@ -1,1 +1,18 @@
 @import "tailwindcss";
+
+
+/* Hide scrollbar for Chrome, Safari, and Edge */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for Firefox */
+html {
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Prevent layout shift when scrollbar is hidden */
+body {
+  -ms-overflow-style: none; /* IE and Edge */
+  overflow-y: scroll; /* Keeps layout consistent */
+}
